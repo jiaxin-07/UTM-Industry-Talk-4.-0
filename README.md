@@ -160,7 +160,7 @@ As a first-year Computer Science student, this session encouraged me to start bu
 
 ## 👥 07 | TEAM SIXFINITY
 
-**Group 8 — SECP1513 Technology and Information System**
+**Group 7 — SECP1513 Technology and Information System**
 
 | No. | Team Member | Matric Number |
 |:---:|---|---|
