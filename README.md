@@ -68,7 +68,7 @@ Universiti Teknologi Malaysia (UTM)
 ## 🖼️ 02 | EVENT HIGHLIGHT
 
 <p align="center">
-  <img src="./IMG_3138.jpeg" width="65%" alt="Industry Talk 4.0 official webinar poster"/>
+  <img src="./webinar-poster.jpg" width="65%" alt="Industry Talk 4.0 official webinar poster"/>
 </p>
 
 <p align="center">
